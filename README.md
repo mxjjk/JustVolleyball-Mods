@@ -4,39 +4,69 @@
 
 | Mod | 在哪里用 | Windows 下载 |
 | --- | --- | --- |
-| [VolleyTactics · 6v6 战术增强](VolleyTactics/) | 本地比赛。选自己的位置，和固定二传配合 | [v1.6.1 ZIP](https://github.com/mxjjk/JustVolleyball-Mods/releases/download/mods-2026-12-27/VolleyTactics-v1.6.1-Windows.zip) |
-| [VolleyPractice · 单人专项训练](VolleyPractice/) | 单人自由练习。网前有二传，对面有发球员，可以重练上一球 | [v1.3.1 ZIP](https://github.com/mxjjk/JustVolleyball-Mods/releases/download/mods-2026-12-27/VolleyPractice-v1.3.1-Windows.zip) |
+| [VolleyTactics · 6v6 战术增强](VolleyTactics/) | 本地 6v6。固定二传、快攻、梯次和后排进攻 | [v1.6.1 ZIP](https://github.com/mxjjk/JustVolleyball-Mods/releases/download/mods-2026-12-27/VolleyTactics-v1.6.1-Windows.zip) |
+| [VolleyPractice · 单人专项训练](VolleyPractice/) | 单人自由练习。按位置练扣球、接发球，重练上一球 | [v1.3.1 ZIP](https://github.com/mxjjk/JustVolleyball-Mods/releases/download/mods-2026-12-27/VolleyPractice-v1.3.1-Windows.zip) |
 | [VolleyMods · Mod 设置](VolleyMods/) | 主菜单。查看版本，选择下次启动加载哪些 Mod | [v1.0.0 ZIP](https://github.com/mxjjk/JustVolleyball-Mods/releases/download/mods-2026-12-27/VolleyMods-v1.0.0-Windows.zip) |
 
-支持 Steam Build `27415229` 和 `27531346`，汉化可选。[安装和更新](#安装和更新) · [游戏里的入口](#进游戏后)
+支持 Steam Build `27415229` 和 `27531346`，汉化可选。
+
+[大师模式](#大师模式的固定二传) · [单人练习](#前排三个位置各练一球) · [安装和更新](#安装和更新) · [游戏里的入口](#进游戏后)
 
 **仅供离线使用。** 联机前请卸载已安装的这些 Mod，再重启游戏。关掉战术或取消勾选后，菜单脚本仍可能加载。
 
-## 四号位要球
+## 大师模式的固定二传
 
-我打主攻习惯先撤到边线外，再斜着冲进来。以前电脑有时会以为主攻赶不上，副攻就先把球扣了。
+看右下角那个红头发、头顶有 **S** 的球员。这一轮他在后排。队友把球防起来，他从一号位插到网前，跳传给已经起跳的副攻，打了个近体快。
 
-![本地 6v6，主攻退到左边线外，接二传的跳传起跳扣球](VolleyTactics/docs/media/approach.gif)
+![后排二传从右侧插上，跳传近体快，副攻在网前扣球](VolleyTactics/docs/media/master-quick-in.gif)
 
-这回主攻已经退到场外，副攻还留在内侧保护，二传照样把球送到了四号位。想打这球，趁对方来球或我方一传时按一次 **X**。
+开本地 6v6，在「二传设置」里启用固定二传。场上照常轮转，负责组织进攻的还是同一个人。二传自己接了第一球，队友就会补上来传。
 
-[换到三号位打近体快](VolleyTactics/) · [轮到后排怎么要球](VolleyTactics/README.md#四号位要球)
+### 同一分里的三次进攻
 
-## 一个人练平拉开
+这几球来自同一分，双方电脑都开了「大师」。每段都从进攻方身后看。
 
-在单人自由练习里按 **F6**，选「四号位 → 平拉开 → 固定」。站到边线外，按 **F5**。
+前排二传看到网前有空当，跳起来直接吊了个**二次球**。
 
-![单人练习，网前二传把平拉开送向左边线，主攻斜向助跑扣球](VolleyPractice/docs/flat.gif)
+![前排二传在第二次触球时把球轻吊过网](VolleyTactics/docs/media/master-second.gif)
 
-如果总是赶不上，退回原位按 **F4**，再来同一球。这次看着一传就开始跑，别等球离开二传的手。
+对面把这球救了起来。网前的副攻先跳，二传却把球留在了进攻线后面，后排主攻从中路跟上打**后三**。
 
-## 接发球
+![副攻先跳掩护，后排主攻在进攻线后起跳，扣后三](VolleyTactics/docs/media/master-pipe.gif)
 
-这球是往五、六号位之间发的短跳飘。
+后三也被防了起来。还是刚才吊球的二传，这次往身后送了个**背快**。副攻在他出手前就离地了。
 
-![对面发球员抛球起跳，接球人把短跳飘垫向网前](VolleyPractice/docs/float-pass.gif)
+![二传向身后传球，副攻在二传右侧打背快](VolleyTactics/docs/media/master-back-fast.gif)
 
-想专门练这条缝，就固定区域，选「随机球种」。换成「实战随机」，对面的站位、出手节奏和落点也会变。[再看一球大力跳发](VolleyPractice/README.md#接发球)
+### 梯次和后二
+
+**梯次**这球看左边。副攻在网前先跳，主攻晚一步跟进，在副攻身后扣球。为了拍清楚跑位，这一球在测试场固定了开局站位和一传，传给谁、何时起跳由电脑决定。
+
+![梯次进攻，副攻先跳，四号位主攻跟进扣半高球](VolleyTactics/docs/media/master-tandem.gif)
+
+**后二**也有副攻掩护。看右下角的接应，他从后排往前冲，在线后起跳。
+
+![二传跳传，接应从右后方助跑，在线后起跳打后二](VolleyTactics/docs/media/master-jump-d.gif)
+
+[跳传短平快](VolleyTactics/docs/media/master-short-quick.gif) · [四号位平拉开](VolleyTactics/docs/media/master-left-fast.gif) · [自己上场怎么要球](VolleyTactics/README.md#四号位要球) · [二传怎么选球](VolleyTactics/docs/TACTICS.md)
+
+## 前排三个位置各练一球
+
+进入单人自由练习，按 **F6** 选位置和球路，站好后按 **F5**。想重来就退回原来的位置按 **F4**，二传会再传一遍刚才那球。
+
+**四号位 · 主攻平拉开**　从左边线外斜着跑进来。黄环标的是击球点，起跳后还会往前冲，记得提前一点跳。
+
+![四号位主攻从左边线外助跑，扣平拉开](VolleyPractice/docs/flat.gif)
+
+**三号位 · 副攻近体快**　站在二传左边，给他留一个身位。留意起跳的那一刻，球还没离开二传的手。
+
+![三号位副攻提前起跳，迎着网前二传的近体快扣球](VolleyPractice/docs/near-quick.gif)
+
+**二号位 · 接应背半高**　二传仍然面向四号位，球从他头顶往身后走。接应从右边线外切进来。
+
+![二号位接应从右侧助跑，扣二传送到身后的背半高](VolleyPractice/docs/back-half.gif)
+
+想练一传，可以让对面的电脑发[大力跳发和短跳飘](VolleyPractice/README.md#接发球)。选「实战随机」，发球站位、出手节奏和落点都会变。
 
 ## 安装和更新
 
