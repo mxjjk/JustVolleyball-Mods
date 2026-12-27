@@ -1,7 +1,7 @@
-/local/
-/backup*/
-/lab/
-/dist/
+local/
+backup*/
+lab/
+dist/
 .godot/
 *.pck
 *.exe
@@ -12,6 +12,12 @@
 *.bak
 *.tmp
 *.uid
-/override.cfg
+override.cfg
 settings.json
 profiles.json
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.nvph
